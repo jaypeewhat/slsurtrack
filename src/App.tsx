@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react';
 const env = (import.meta as any).env || {};
 
 // Sensible defaults so the site still works even if env vars aren't configured (e.g., fresh repo/Pages)
-const DEFAULT_DRIVER_APK = 'https://www.mediafire.com/file/r26vta7s6h9tfml/application-94db4ca4-e4d8-4379-bff9-7e28caaec3d0.apk/file';
+const DEFAULT_DRIVER_APK = 'https://www.mediafire.com/file/82stz6rwelf39f0/application-43d8dc07-d4fc-4d62-9f53-0a4657ad1414.apk/file';
 const DEFAULT_STUDENT_APK = 'https://www.mediafire.com/file/92hmti92ms034hk/application-e5ab4b1b-a9f1-43b2-b4dd-549d6006fece.apk/file';
 const DEFAULT_DRIVER_PASS = 'driveronly123';
 
